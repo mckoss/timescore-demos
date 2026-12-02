@@ -1,4 +1,5 @@
 key	tmdb_id	title	year	poster_path	checked
+imdb:tt0099785	771	Home Alone	1990	/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg	2026-12-02
 imdb:tt0372784	272	Batman Begins	2005	/sPX89Td70IDDjVr85jdSBb4rWGr.jpg	2026-11-07
 imdb:tt0381061	36557	Casino Royale	2006	/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg	2026-11-24
 imdb:tt0434409	752	V for Vendetta	2006	/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg	2026-11-07
@@ -37,6 +38,7 @@ imdb:tt27165187	1101383	The End of Oak Street	2026	/7DmtuAK5gYGlMFA45Oxkl1bEpIC.
 imdb:tt27369017	1058424	Hope	2026	/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg	2026-11-09
 imdb:tt27419420	1153576	Street Fighter	2026	/ccxdepKqORLwccbzvO4eAGkN0IC.jpg	2026-11-20
 imdb:tt27988879	656908	Ramayana: Rise of a Legend	2026	/hz2Hv8tPToHvQ7HaxzqeLvahmcJ.jpg	2026-11-07
+imdb:tt28535715	1255833	Whalefall	2026	/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg	2026-12-02
 imdb:tt29611136	1195803	Wicker	2026	/5sVi66aTT9X2uMldmIwu9JW3hZ2.jpg	2026-11-27
 imdb:tt31170389	1212763	Evil Dead Burn	2026	/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg	2026-11-07
 imdb:tt32213169	1280115	Way of the Warrior Kid	2026	/atI81xXKNVah7PJFBo3aXqQKtnG.jpg	2026-11-29
@@ -118,6 +120,7 @@ tmdb:1232569	1232569	Pinocchio: Unstrung	2026	/hJNdizFlxOW89edX3Rzr6OliSFI.jpg	2
 tmdb:1236045	1236045	Animals	2026	/iISM36voS1E8gX9BM0DVK0kgi3E.jpg	2026-11-04
 tmdb:1244523	1244523	Beware Boiúna	2026	/uW5YMPxJUzT9bkafrCKHXjPTCoQ.jpg	2026-11-07
 tmdb:1248832	1248832	Digger	2026	/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg	2026-11-04
+tmdb:1255833	1255833	Whalefall	2026	/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg	2026-12-02
 tmdb:1263337	1263337	Heart of the Beast	2026	/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg	2026-11-07
 tmdb:1273221	1273221	Scary Movie	2026	/znHT8peERZRWG1ME3r0Db0EV8k8.jpg	2026-11-04
 tmdb:1275779	1275779	Disclosure Day	2026	/AnJ8IQJI23hNpYXVNaythu061Ru.jpg	2026-11-04
@@ -155,6 +158,7 @@ tmdb:1440098	1440098	Drawn Together	2026	/6rpvddXbaQPOi0fB2HKWbZ3uUSg.jpg	2026-1
 tmdb:1453407	1453407	Gajab Raat	2026	/e4N7M52cBbyi24xLga8yI6yt1u1.jpg	2026-11-07
 tmdb:1458300	1458300	The Mosquito Bowl	2026	/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg	2026-11-29
 tmdb:1474226	1474226	Evil Dress	2026	/4346oRUfjNtBezOQoKiu31J34L9.jpg	2026-11-14
+tmdb:1480665	1480665	The Hunchback, Soul of Paris	2026	/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg	2026-12-02
 tmdb:1481343	1481343	The Devil's Mouth	2026	/lH8k9uCWYn2b2gsYleqYBDPbWa8.jpg	2026-11-04
 tmdb:1482547	1482547	Zip Wire	2026	/cO7J0XSVKPlAjUCMWC7DVBn1Py2.jpg	2026-11-04
 tmdb:1492566	1492566	Dracula Eternal	2026	/qDFHLI5s1o7TgeBN4wSPrvJN8D5.jpg	2026-11-27
@@ -207,6 +211,7 @@ tmdb:656908	656908	Ramayana: Rise of a Legend	2026	/dPrtk4iNf6T5w8fWfg4uxDDbJSW.
 tmdb:687163	687163	Project Hail Mary	2026	/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg	2026-11-04
 tmdb:695721	695721	The Hunger Games: The Ballad of Songbirds & Snakes	2023	/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg	2026-11-24
 tmdb:70160	70160	The Hunger Games	2012	/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg	2026-11-26
+tmdb:771	771	Home Alone	1990	/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg	2026-12-02
 tmdb:791523	791523	Wildwood	2026	/8g7q6o54WfKWRmUQ0Ye8OskevUY.jpg	2026-11-04
 tmdb:801688	801688	Kalki 2898-AD	2024	/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg	2026-11-24
 tmdb:860508	860508	The Whisper Man	2026	/ndRs5lADYm0PeVjuOxaMcInY0o2.jpg	2026-11-04
