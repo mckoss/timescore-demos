@@ -289,6 +289,7 @@ wikipedia:2026_BWF_World_Tour_Finals	0	Culture.Sports:0.98	2026-12-11
 wikipedia:2026_Ballon_d'Or	0	Culture.Sports:1.00	2026-11-07
 wikipedia:2026_Bangladeshi_general_election	0	Geography.Regions.Asia.South_Asia:0.97;Geography.Regions.Asia.Asia*:0.97;History_and_Society.Politics_and_government:0.84	2026-11-07
 wikipedia:2026_Barič_explosion	0	Geography.Regions.Europe.Europe*:0.98;Geography.Regions.Europe.Southern_Europe:0.75;History_and_Society.Politics_and_government:0.64	2026-12-13
+wikipedia:2026_Barič_explosions	0	Geography.Regions.Europe.Europe*:0.85;History_and_Society.Politics_and_government:0.74	2026-12-15
 wikipedia:2026_Berlin_state_election	0	History_and_Society.Politics_and_government:0.97;Geography.Regions.Europe.Western_Europe:0.95;Geography.Regions.Europe.Europe*:0.91	2026-11-07
 wikipedia:2026_Binance_hack	0	STEM.STEM*:0.69;STEM.Computing:0.64	2026-11-07
 wikipedia:2026_Brazilian_general_election	0	Geography.Regions.Americas.South_America:0.96;History_and_Society.Politics_and_government:0.71	2026-11-07
@@ -397,6 +398,7 @@ wikipedia:2026_Michigan_gubernatorial_election	0	Geography.Regions.Americas.Nort
 wikipedia:2026_Microsoft_outage	0	STEM.STEM*:0.87;Culture.Media.Media*:0.79;STEM.Technology:0.74;Culture.Media.Software:0.64;STEM.Computing:0.52	2026-11-14
 wikipedia:2026_Milwaukee_Brewers_season	0	Culture.Sports:0.96;Geography.Regions.Americas.North_America:0.91	2026-11-07
 wikipedia:2026_Milwaukee_Islamic_Dawa_Center_shooting	0	Geography.Regions.Americas.North_America:0.91;History_and_Society.Politics_and_government:0.52	2026-12-13
+wikipedia:2026_Milwaukee_mosque_shooting	0	Geography.Regions.Americas.North_America:0.91;History_and_Society.Politics_and_government:0.55	2026-12-15
 wikipedia:2026_Minab_school_airstrike	0	Geography.Regions.Asia.Asia*:0.55	2026-11-07
 wikipedia:2026_Morocco–Spain_border_incident	0	History_and_Society.Politics_and_government:0.89;Geography.Regions.Europe.Europe*:0.63	2026-11-07
 wikipedia:2026_MotoGP_World_Championship	0	Culture.Sports:0.95	2026-11-07
@@ -722,6 +724,7 @@ wikipedia:Adam_Driver	1	Culture.Media.Films:0.96;Culture.Media.Media*:0.96;Geogr
 wikipedia:Adam_Hamawy	1	Culture.Biography.Biography*:0.93;Geography.Regions.Americas.North_America:0.83	2026-11-07
 wikipedia:Adam_Hamilton_(American_politician)	1	Geography.Regions.Americas.North_America:0.79;Culture.Biography.Biography*:0.64;Culture.Philosophy_and_religion:0.63	2026-11-07
 wikipedia:Adam_Hamilton_(pastor)	1	Culture.Philosophy_and_religion:0.93;Culture.Biography.Biography*:0.77;Geography.Regions.Americas.North_America:0.67	2026-11-07
+wikipedia:Adam_Lanza	1	STEM.STEM*:0.84	2026-12-15
 wikipedia:Adam_Levine	1	Culture.Media.Media*:0.95;Culture.Media.Music:0.81;Culture.Biography.Biography*:0.52	2026-11-07
 wikipedia:Adam_Pearson_(actor)	1	Culture.Media.Media*:0.96;Culture.Media.Films:0.92;Culture.Biography.Biography*:0.91	2026-11-09
 wikipedia:Adam_Peaty	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.75	2026-11-07
@@ -1005,9 +1008,11 @@ wikipedia:Amitabh_Bachchan	1	Geography.Regions.Asia.South_Asia:0.94;Geography.Re
 wikipedia:Amityville_murders	0	Geography.Regions.Americas.North_America:0.72	2026-11-14
 wikipedia:Amol_Rajan	1	Culture.Biography.Biography*:0.92;Culture.Media.Media*:0.73	2026-11-07
 wikipedia:Amon-Ra_St._Brown	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.99	2026-11-13
+wikipedia:Amphicyonidae	0	STEM.STEM*:1.00;STEM.Biology:0.98;STEM.Earth_and_environment:0.88	2026-12-15
 wikipedia:Amran_Sulaiman	1	Geography.Regions.Asia.Southeast_Asia:1.00;Geography.Regions.Asia.Asia*:0.99;Culture.Biography.Biography*:0.77;History_and_Society.Politics_and_government:0.76	2026-11-24
 wikipedia:Amrita_Singh	1	Geography.Regions.Asia.South_Asia:0.99;Geography.Regions.Asia.Asia*:0.99;Culture.Media.Films:0.99;Culture.Media.Media*:0.98;Culture.Biography.Biography*:0.71	2026-12-11
 wikipedia:Amschel_Rothschild	1	Culture.Biography.Biography*:0.80;Geography.Regions.Europe.Europe*:0.78;History_and_Society.Business_and_economics:0.67	2026-12-11
+wikipedia:Amundsen's_South_Pole_expedition	0	Geography.Geographical:0.74;Geography.Regions.Europe.Europe*:0.65;STEM.STEM*:0.52	2026-12-15
 wikipedia:Amy_Acton	1	Geography.Regions.Americas.North_America:0.88	2026-11-07
 wikipedia:Amy_Adams	1	Culture.Media.Media*:0.95;Culture.Media.Films:0.94;Culture.Biography.Women:0.79;Culture.Biography.Biography*:0.70;Geography.Regions.Americas.North_America:0.62	2026-12-02
 wikipedia:Amy_Aquino	1	Culture.Media.Media*:0.70	2026-11-17
@@ -1217,6 +1222,7 @@ wikipedia:Arab_citizens_of_Israel	0	Geography.Regions.Asia.West_Asia:0.99;Geogra
 wikipedia:Arabic_numerals	0	STEM.STEM*:0.59	2026-11-07
 wikipedia:Aracelio_Iglesias	1	Geography.Regions.Americas.Central_America:0.99;Culture.Biography.Biography*:0.99	2026-11-09
 wikipedia:Arafat_Minhas	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.87;Geography.Regions.Asia.Asia*:0.81;Geography.Regions.Asia.South_Asia:0.65	2026-11-07
+wikipedia:Aragorn	0	Culture.Media.Media*:0.69	2026-12-15
 wikipedia:Aran_Murphy	1	Geography.Regions.Europe.Europe*:0.82;Culture.Media.Entertainment:0.64;Culture.Media.Media*:0.57	2026-11-07
 wikipedia:Arcane_(TV_series)	0	Culture.Media.Media*:0.93;Culture.Media.Television:0.73	2026-11-08
 wikipedia:ArcelorMittal_Orbit	0	Geography.Regions.Europe.Northern_Europe:0.95;Culture.Visual_arts.Visual_arts*:0.93;Geography.Regions.Europe.Europe*:0.92	2026-11-10
@@ -1505,6 +1511,7 @@ wikipedia:Bella_Ramsey	1	Culture.Media.Media*:0.95;Culture.Biography.Biography*:
 wikipedia:Belle_Gibson	1	STEM.STEM*:0.91;Culture.Philosophy_and_religion:0.85;STEM.Medicine_&_Health:0.81	2026-11-08
 wikipedia:Belmont_Cameli	1	Culture.Media.Media*:0.82;Culture.Biography.Biography*:0.70;Culture.Media.Films:0.65	2026-11-07
 wikipedia:Below_(miniseries)	0	Culture.Media.Television:0.90;Culture.Media.Media*:0.89	2026-11-07
+wikipedia:Ben-Hur_(1959_film)	0	Culture.Media.Films:0.99;Culture.Media.Media*:0.99	2026-12-15
 wikipedia:Ben_Affleck	1	Culture.Media.Media*:0.91;Culture.Media.Films:0.85;Culture.Biography.Biography*:0.68;Geography.Regions.Americas.North_America:0.59	2026-11-07
 wikipedia:Ben_Carroll	1	Geography.Regions.Oceania:0.99;History_and_Society.Politics_and_government:0.90;Culture.Biography.Biography*:0.74	2026-11-29
 wikipedia:Ben_Cleveland	1	Culture.Sports:1.00;Culture.Biography.Biography*:1.00	2026-12-11
@@ -1873,6 +1880,7 @@ wikipedia:Bully_(album)	0	Culture.Media.Media*:0.96;Culture.Media.Music:0.90	202
 wikipedia:Bum_Farto	1	Culture.Biography.Biography*:0.69	2026-11-28
 wikipedia:Buran_(spacecraft)	0	STEM.Space:1.00;History_and_Society.Transportation:1.00;STEM.Technology:1.00;STEM.STEM*:1.00	2026-11-16
 wikipedia:Burkina_Faso	0	Geography.Regions.Africa.Africa*:0.94;Geography.Regions.Africa.Western_Africa:0.57	2026-11-07
+wikipedia:Bursera_graveolens	0	STEM.Biology:1.00;STEM.STEM*:1.00	2026-12-15
 wikipedia:Busy_Philipps	1	Geography.Regions.Americas.North_America:0.88;Culture.Media.Media*:0.86;Culture.Biography.Biography*:0.79;Culture.Biography.Women:0.71	2026-11-07
 wikipedia:Buzz_Aldrin	1	History_and_Society.Transportation:0.90;STEM.STEM*:0.88;Culture.Biography.Biography*:0.84;STEM.Space:0.73;STEM.Technology:0.61	2026-11-07
 wikipedia:Buzzy_Peltola	1	Geography.Regions.Americas.North_America:0.99;Culture.Biography.Biography*:0.98;History_and_Society.Politics_and_government:0.79	2026-11-07
@@ -1921,6 +1929,7 @@ wikipedia:Calypso_(mythology)	0	Culture.Literature:0.64;Geography.Regions.Europe
 wikipedia:Cam_Booser	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.89;Geography.Regions.Americas.North_America:0.83	2026-11-07
 wikipedia:Cam_Schlittler	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.99;Geography.Regions.Americas.North_America:0.86	2026-11-07
 wikipedia:Cam_Skattebo	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.93	2026-11-07
+wikipedia:Cameo_(band)	0	Culture.Media.Media*:0.99;Culture.Media.Music:0.98;Culture.Biography.Biography*:0.55	2026-12-15
 wikipedia:Cameron_Bancroft	1	Culture.Sports:1.00;Geography.Regions.Oceania:1.00;Culture.Biography.Biography*:0.89	2026-11-19
 wikipedia:Cameron_Boozer	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.96;Geography.Regions.Americas.North_America:0.53	2026-11-07
 wikipedia:Cameron_Boyce	1	Culture.Biography.Biography*:0.95;Culture.Media.Films:0.89;Culture.Media.Media*:0.85;Geography.Regions.Americas.North_America:0.65	2026-11-08
@@ -1944,6 +1953,7 @@ wikipedia:Candace_Cameron_Bure	1	Culture.Media.Media*:0.82;Culture.Biography.Bio
 wikipedia:Candace_Owens	1	History_and_Society.Politics_and_government:0.86;Geography.Regions.Americas.North_America:0.65	2026-11-07
 wikipedia:Candice_Swanepoel	1	Culture.Biography.Biography*:1.00;Culture.Biography.Women:0.75;Culture.Visual_arts.Fashion:0.73;Culture.Visual_arts.Visual_arts*:0.62	2026-11-07
 wikipedia:Candidates_Tournament_2026	0	Culture.Sports:1.00	2026-11-07
+wikipedia:Candide	0	Culture.Literature:0.56	2026-12-15
 wikipedia:Candy_Montgomery	1	Culture.Biography.Biography*:0.85;Culture.Biography.Women:0.81;Geography.Regions.Americas.North_America:0.64	2026-11-07
 wikipedia:Cane_Corso	0	STEM.STEM*:1.00;STEM.Biology:1.00	2026-12-05
 wikipedia:Canelo_Álvarez	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.61;Geography.Regions.Americas.North_America:0.61	2026-11-07
@@ -2399,6 +2409,7 @@ wikipedia:Cory_Booker	1	History_and_Society.Politics_and_government:0.94;Culture
 wikipedia:Costa_Concordia	0	History_and_Society.Transportation:0.98	2026-11-07
 wikipedia:Costa_Concordia_disaster	0		2026-11-07
 wikipedia:Count_Binface	0		2026-11-07
+wikipedia:Counter-Strike_surfing	0	Culture.Media.Video_games:1.00;Culture.Internet_culture:1.00;Culture.Media.Media*:1.00	2026-12-15
 wikipedia:Courteney_Cox	1	Culture.Media.Media*:0.98;Culture.Media.Films:0.91;Geography.Regions.Americas.North_America:0.80;Culture.Biography.Biography*:0.78;Culture.Biography.Women:0.53	2026-11-07
 wikipedia:Courtney_Stodden	1	Culture.Media.Media*:0.91;Culture.Biography.Biography*:0.83;Culture.Biography.Women:0.71;History_and_Society.Society:0.62	2026-11-07
 wikipedia:Coven_Academy	0	Culture.Media.Media*:0.97;Culture.Media.Television:0.97	2026-11-07
@@ -2428,6 +2439,7 @@ wikipedia:Crossed_letter	0	History_and_Society.History:0.99;Culture.Literature:0
 wikipedia:Crown_Jewel_(2025)	0	Culture.Media.Television:1.00;Culture.Media.Entertainment:1.00;Culture.Media.Media*:1.00	2026-11-07
 wikipedia:Crown_Jewel_(2026)	0	Culture.Media.Television:1.00;Culture.Media.Entertainment:1.00;Culture.Media.Media*:0.99	2026-11-07
 wikipedia:Crud_(radioactive_waste)	0	STEM.STEM*:1.00;STEM.Technology:0.90	2026-11-07
+wikipedia:Cruz_Azul	0	Culture.Sports:1.00	2026-12-15
 wikipedia:Crysencio_Summerville	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.90	2026-11-07
 wikipedia:Crystal_Dynamics	0	Culture.Media.Video_games:0.99;Culture.Internet_culture:0.99;Culture.Media.Media*:0.96	2026-12-12
 wikipedia:Crystal_Lake_(TV_series)	0	Culture.Media.Media*:0.90;Culture.Media.Films:0.57	2026-11-07
@@ -2542,6 +2554,7 @@ wikipedia:Daniel_Jones_(American_football)	1	Culture.Sports:1.00;Culture.Biograp
 wikipedia:Daniel_Kinahan	1	Geography.Regions.Europe.Northern_Europe:0.94;Geography.Regions.Europe.Europe*:0.90;History_and_Society.Politics_and_government:0.75	2026-11-07
 wikipedia:Daniel_Lewin	0	Culture.Biography.Biography*:0.99;Geography.Regions.Americas.North_America:0.72	2026-11-07
 wikipedia:Daniel_Naroditsky	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.80	2026-11-07
+wikipedia:Daniel_Noboa	1	Culture.Biography.Biography*:0.91;History_and_Society.Politics_and_government:0.72	2026-12-15
 wikipedia:Daniel_P._Driscoll	1	Culture.Biography.Biography*:0.94;Geography.Regions.Americas.North_America:0.75;History_and_Society.Military_and_warfare:0.72	2026-11-07
 wikipedia:Daniel_Quinn-Toye	1	Culture.Media.Films:0.99;Culture.Media.Media*:0.90;Culture.Biography.Biography*:0.60;Geography.Regions.Europe.Northern_Europe:0.57;Geography.Regions.Europe.Europe*:0.53	2026-12-02
 wikipedia:Daniel_Radcliffe	1	Culture.Media.Media*:0.94;Culture.Media.Films:0.73;Culture.Biography.Biography*:0.62	2026-11-15
@@ -2718,6 +2731,7 @@ wikipedia:December_10	0		2026-12-11
 wikipedia:December_11	0		2026-12-12
 wikipedia:December_12	0	Culture.Biography.Biography*:0.61	2026-12-13
 wikipedia:December_13	0	Culture.Biography.Biography*:0.55	2026-12-14
+wikipedia:December_14	0		2026-12-15
 wikipedia:December_2	0	Culture.Biography.Biography*:0.51	2026-12-03
 wikipedia:December_3	0		2026-12-04
 wikipedia:December_4	0	Culture.Biography.Biography*:0.50	2026-12-05
@@ -2927,6 +2941,7 @@ wikipedia:Doria_Ragland	1	Culture.Biography.Biography*:0.97;Geography.Regions.Am
 wikipedia:Doris_Buffett	1	History_and_Society.Business_and_economics:0.90;Culture.Biography.Biography*:0.88;Geography.Regions.Americas.North_America:0.77;History_and_Society.Education:0.55	2026-12-03
 wikipedia:Doris_Miller	1	History_and_Society.Military_and_warfare:0.93;Geography.Regions.Americas.North_America:0.90;Culture.Biography.Biography*:0.80	2026-11-22
 wikipedia:Dorothy_(film)	0	Culture.Media.Media*:1.00;Culture.Media.Films:1.00;Geography.Regions.Asia.Asia*:0.72;Geography.Regions.Asia.South_Asia:0.62	2026-11-07
+wikipedia:Dota_O_Ako	0	Culture.Media.Media*:1.00;Culture.Media.Music:0.97	2026-12-15
 wikipedia:Double_or_Nothing_(2026)	0	Culture.Media.Television:1.00;Culture.Media.Entertainment:1.00;Culture.Media.Media*:0.99	2026-11-07
 wikipedia:Doug_Christie	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.94;Geography.Regions.Americas.North_America:0.67	2026-12-04
 wikipedia:Doug_Emhoff	1	Culture.Biography.Biography*:0.89;Geography.Regions.Americas.North_America:0.84;Culture.Biography.Women:0.81	2026-11-08
@@ -2992,6 +3007,7 @@ wikipedia:Duran_Duran	0	Culture.Media.Media*:0.95;Culture.Media.Music:0.90	2026-
 wikipedia:Duran_Duran_(1981_album)	0	Culture.Media.Music:0.99;Culture.Media.Media*:0.99	2026-11-27
 wikipedia:Durrës	0	Geography.Regions.Europe.Southern_Europe:0.96;Geography.Regions.Europe.Europe*:0.94	2026-11-07
 wikipedia:Dushyant_Kumar_Gautam	1	Culture.Biography.Biography*:0.98;Geography.Regions.Asia.South_Asia:0.94;Geography.Regions.Asia.Asia*:0.93	2026-11-07
+wikipedia:Dusky_sengi	0	STEM.STEM*:1.00;STEM.Biology:1.00	2026-12-15
 wikipedia:Dustin_Byfuglien	1	Culture.Sports:1.00;Culture.Biography.Biography*:1.00;Geography.Regions.Americas.North_America:0.83	2026-11-07
 wikipedia:Dustin_Hoffman	1	Culture.Media.Media*:0.98;Culture.Media.Films:0.96;Culture.Biography.Biography*:0.55	2026-11-09
 wikipedia:Dustin_May	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.96;Geography.Regions.Americas.North_America:0.74	2026-11-07
@@ -3218,6 +3234,7 @@ wikipedia:Eric_Bana	1	Culture.Media.Media*:0.97;Geography.Regions.Oceania:0.97;C
 wikipedia:Eric_Bauza	1	Culture.Media.Media*:0.90;Culture.Media.Television:0.57	2026-11-07
 wikipedia:Eric_Bruskotter	1	Culture.Biography.Biography*:0.99;Culture.Media.Films:0.89;Culture.Media.Media*:0.86;Geography.Regions.Americas.North_America:0.58	2026-11-07
 wikipedia:Eric_Dane	1	Culture.Biography.Biography*:0.98;Culture.Media.Media*:0.96;Culture.Media.Television:0.90;Culture.Media.Films:0.89;Geography.Regions.Americas.North_America:0.88	2026-11-07
+wikipedia:Eric_Esch	1	Culture.Sports:0.87;Culture.Biography.Biography*:0.72;Geography.Regions.Americas.North_America:0.56	2026-12-15
 wikipedia:Eric_Lefkofsky	1	Culture.Biography.Biography*:1.00;Geography.Regions.Americas.North_America:0.99	2026-11-07
 wikipedia:Eric_Schmitt	1	History_and_Society.Politics_and_government:0.98;Geography.Regions.Americas.North_America:0.96;Culture.Biography.Biography*:0.96	2026-11-07
 wikipedia:Eric_Stewart	1	Culture.Media.Music:0.95;Culture.Media.Media*:0.94	2026-12-08
@@ -3467,6 +3484,7 @@ wikipedia:Frank_Zappa	1	Culture.Media.Music:0.98;Culture.Media.Media*:0.97	2026-
 wikipedia:Frankenstein	0	Culture.Literature:0.80;Culture.Media.Media*:0.73;Culture.Biography.Biography*:0.52	2026-11-07
 wikipedia:Frankenstein_(2025_film)	0	Culture.Media.Media*:0.97;Culture.Media.Films:0.97	2026-11-07
 wikipedia:Frankie_Muniz	1	Culture.Biography.Biography*:0.60	2026-11-07
+wikipedia:Frankincense	0	STEM.STEM*:0.78	2026-12-15
 wikipedia:Franklin_D._Roosevelt	0	Geography.Regions.Americas.North_America:0.83;History_and_Society.Politics_and_government:0.61;Culture.Biography.Biography*:0.56	2026-11-07
 wikipedia:Franklin_Richards_(character)	0	Culture.Visual_arts.Visual_arts*:0.98;Culture.Literature:0.98;Culture.Visual_arts.Comics_and_Anime:0.98	2026-11-08
 wikipedia:Franz_Joseph_I	0	Geography.Regions.Europe.Europe*:0.92;Culture.Biography.Biography*:0.85	2026-11-14
@@ -3479,6 +3497,7 @@ wikipedia:Fred_Astaire	1	Culture.Media.Media*:0.99;Culture.Media.Music:0.77;Cult
 wikipedia:Fred_Nile	1	Geography.Regions.Oceania:0.99;History_and_Society.Politics_and_government:0.96;Culture.Biography.Biography*:0.58	2026-11-23
 wikipedia:Fred_Rogers	1	Culture.Biography.Biography*:0.74;Geography.Regions.Americas.North_America:0.61;Culture.Media.Media*:0.56	2026-11-26
 wikipedia:Fred_Trump	1	Geography.Regions.Americas.North_America:0.68	2026-11-07
+wikipedia:Fred_Vasseur	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.62	2026-12-15
 wikipedia:Fred_Warner_(American_football)	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.96;Geography.Regions.Americas.North_America:0.52	2026-11-07
 wikipedia:Fred_West	1	Culture.Biography.Biography*:0.62	2026-11-08
 wikipedia:Freddie_Freeman	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.92;Geography.Regions.Americas.North_America:0.76	2026-11-07
@@ -3625,6 +3644,7 @@ wikipedia:George_Takei	1	Culture.Biography.Biography*:0.90;Culture.Media.Media*:
 wikipedia:George_V	0	Culture.Biography.Biography*:0.83	2026-11-07
 wikipedia:George_VI	0	Culture.Biography.Biography*:0.85	2026-11-07
 wikipedia:George_W._Bush	1	Geography.Regions.Americas.North_America:0.83;History_and_Society.Politics_and_government:0.72	2026-11-07
+wikipedia:George_W._Bush_shoe-throwing_incident	0		2026-12-15
 wikipedia:George_Washington	0	Geography.Regions.Americas.North_America:0.87;Culture.Biography.Biography*:0.54	2026-11-07
 wikipedia:George_Wendt	1	Culture.Media.Media*:0.86;Culture.Biography.Biography*:0.74;Geography.Regions.Americas.North_America:0.52	2026-11-08
 wikipedia:George_Wyner	1	Culture.Biography.Biography*:0.98;Culture.Media.Media*:0.81;Culture.Media.Films:0.69;Geography.Regions.Americas.North_America:0.55	2026-12-11
@@ -3949,6 +3969,7 @@ wikipedia:Harmeet_Dhillon	1	Geography.Regions.Americas.North_America:0.80;Cultur
 wikipedia:Harold_Godwinson	0	Culture.Biography.Biography*:0.98;History_and_Society.History:0.88;Geography.Regions.Europe.Europe*:0.71;Geography.Regions.Europe.Northern_Europe:0.68	2026-11-07
 wikipedia:Harold_Holt	1	Geography.Regions.Oceania:1.00;History_and_Society.Politics_and_government:0.86	2026-12-02
 wikipedia:Harold_Ramis	1	Culture.Media.Media*:0.86;Culture.Media.Films:0.83;Culture.Biography.Biography*:0.74;Geography.Regions.Americas.North_America:0.67	2026-11-07
+wikipedia:Harper_Murray	1	Culture.Biography.Biography*:1.00;Culture.Sports:0.99	2026-12-15
 wikipedia:Harper_Steele	1	Culture.Biography.Biography*:0.98;Culture.Media.Media*:0.97;History_and_Society.Society:0.97;Culture.Media.Films:0.90;Culture.Media.Entertainment:0.64	2026-11-13
 wikipedia:Harrison_Butker	1	Culture.Sports:0.93;Culture.Biography.Biography*:0.90	2026-11-07
 wikipedia:Harrison_Ford	1	Culture.Media.Media*:0.98;Culture.Media.Films:0.97;Geography.Regions.Americas.North_America:0.61;Culture.Biography.Biography*:0.53	2026-11-07
@@ -3972,6 +3993,7 @@ wikipedia:Harry_Souttar	1	Culture.Sports:0.96;Culture.Biography.Biography*:0.81	
 wikipedia:Harry_Styles	1	Culture.Media.Media*:0.89;Culture.Media.Music:0.61	2026-11-07
 wikipedia:Harry_Treadaway	1	Culture.Media.Media*:0.93;Culture.Media.Television:0.67;Culture.Media.Films:0.63;Culture.Biography.Biography*:0.59	2026-12-09
 wikipedia:Haruki_Murakami	1	Culture.Literature:0.59	2026-11-07
+wikipedia:Haruki_Muramatsu	1	Culture.Sports:0.96;Culture.Biography.Biography*:0.93	2026-12-15
 wikipedia:Harvey_Barnes	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.88	2026-12-03
 wikipedia:Harvey_S._Firestone	1	Culture.Biography.Biography*:0.94;Geography.Regions.Americas.North_America:0.51	2026-11-26
 wikipedia:Harvey_S._Firestone_Jr.	0	Culture.Biography.Biography*:0.99	2026-11-26
@@ -4001,6 +4023,7 @@ wikipedia:Heath_Ledger	1	Culture.Media.Media*:0.97;Culture.Media.Films:0.95	2026
 wikipedia:Heather_Headley	1	Culture.Media.Music:0.99;Culture.Media.Media*:0.99;Culture.Biography.Women:0.71;Culture.Biography.Biography*:0.67	2026-11-07
 wikipedia:Heather_McComb	1	Culture.Biography.Biography*:1.00;Culture.Media.Films:0.89;Culture.Media.Media*:0.88;Culture.Biography.Women:0.60	2026-11-07
 wikipedia:Heather_Menzies	1	Culture.Media.Media*:0.98;Culture.Media.Films:0.97;Culture.Biography.Biography*:0.92	2026-12-02
+wikipedia:Heather_Thomas	1	Culture.Media.Films:0.93;Culture.Media.Media*:0.88;Culture.Biography.Biography*:0.84	2026-12-15
 wikipedia:Hedy_Fry	1	Geography.Regions.Americas.North_America:0.97;Culture.Biography.Biography*:0.94	2026-11-07
 wikipedia:Heeramandi	0	Geography.Regions.Asia.Asia*:0.89;Culture.Media.Media*:0.86;Geography.Regions.Asia.South_Asia:0.84;Culture.Media.Films:0.59	2026-11-09
 wikipedia:Heidi_Game	0	Culture.Sports:0.95	2026-11-19
@@ -4406,16 +4429,19 @@ wikipedia:J._J._Spaun	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.67	20
 wikipedia:J._J._Watt	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.86;Geography.Regions.Americas.North_America:0.64	2026-11-27
 wikipedia:J._K._Rowling	1	Culture.Literature:0.87;Culture.Media.Media*:0.84;Culture.Biography.Biography*:0.66;Culture.Media.Books:0.62	2026-12-14
 wikipedia:J._M._W._Turner	1	Geography.Regions.Europe.Europe*:0.64	2026-11-11
+wikipedia:J._P._Morgan	1	Geography.Regions.Americas.North_America:0.67;History_and_Society.Business_and_economics:0.56	2026-12-15
 wikipedia:J._R._R._Tolkien	1		2026-11-16
 wikipedia:J._Robert_Oppenheimer	1	Culture.Biography.Biography*:0.65;STEM.STEM*:0.52	2026-11-07
 wikipedia:J._Sai_Deepak	1	Geography.Regions.Asia.South_Asia:0.97;Geography.Regions.Asia.Asia*:0.96	2026-11-29
 wikipedia:JB_Pritzker	1	Geography.Regions.Americas.North_America:0.97;Culture.Biography.Biography*:0.65	2026-11-07
+wikipedia:JC_Chasez	1	Culture.Media.Media*:0.88;Culture.Media.Music:0.78;Culture.Biography.Biography*:0.65	2026-12-15
 wikipedia:JC_Latham	1	Culture.Sports:0.97;Culture.Biography.Biography*:0.95	2026-11-07
 wikipedia:JD_Vance	1	History_and_Society.Politics_and_government:0.92;Geography.Regions.Americas.North_America:0.90;Culture.Biography.Biography*:0.73	2026-11-07
 wikipedia:JJ_(singer)	1	Culture.Media.Media*:0.99;Culture.Media.Music:0.94;Geography.Regions.Europe.Europe*:0.80;Culture.Media.Television:0.78	2026-11-08
 wikipedia:JJ_Gabriel	1	Culture.Biography.Biography*:1.00;Culture.Sports:0.98;Geography.Regions.Europe.Europe*:0.57	2026-11-07
 wikipedia:JRD_Tata	1	Geography.Regions.Asia.South_Asia:0.98;Geography.Regions.Asia.Asia*:0.96;Culture.Biography.Biography*:0.95	2026-11-07
 wikipedia:JSW_MG_Motor_India	0	Geography.Regions.Asia.Asia*:0.89;Geography.Regions.Asia.South_Asia:0.82;History_and_Society.Transportation:0.76;STEM.Engineering:0.73;STEM.STEM*:0.69;History_and_Society.Business_and_economics:0.58	2026-12-05
+wikipedia:Ja'Kobi_Gillespie	1	Culture.Biography.Biography*:1.00;Culture.Sports:1.00	2026-12-15
 wikipedia:Ja'Marr_Chase	1	Culture.Sports:0.96;Culture.Biography.Biography*:0.92	2026-11-17
 wikipedia:Ja_Morant	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.95;Geography.Regions.Americas.North_America:0.62	2026-11-07
 wikipedia:Jaafar_Jackson	1	Culture.Media.Media*:0.91;Culture.Media.Films:0.88;Culture.Biography.Biography*:0.64	2026-11-07
@@ -4532,6 +4558,7 @@ wikipedia:James_Carville	1	Geography.Regions.Americas.North_America:0.67;History
 wikipedia:James_Channel	1	Culture.Internet_culture:1.00;Culture.Media.Video_games:1.00;Culture.Media.Media*:1.00	2026-11-07
 wikipedia:James_Comey	1	Geography.Regions.Americas.North_America:0.90;Culture.Biography.Biography*:0.86;History_and_Society.Politics_and_government:0.69	2026-11-07
 wikipedia:James_Cook_(running_back)	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.93	2026-11-11
+wikipedia:James_Cook_III	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.92	2026-12-15
 wikipedia:James_D'Arcy	1	Culture.Biography.Biography*:0.96;Culture.Media.Media*:0.86;Geography.Regions.Europe.Northern_Europe:0.68;Culture.Media.Films:0.64	2026-11-07
 wikipedia:James_Denton	1	Culture.Media.Media*:0.96;Culture.Biography.Biography*:0.67;Geography.Regions.Americas.North_America:0.64;Culture.Media.Films:0.62;Culture.Media.Television:0.55	2026-11-15
 wikipedia:James_Dolan_(businessman)	1	Culture.Sports:0.99;Geography.Regions.Americas.North_America:0.75	2026-11-07
@@ -4578,8 +4605,10 @@ wikipedia:James_Watson	1	Culture.Biography.Biography*:0.95;STEM.STEM*:0.81	2026-
 wikipedia:Jamie-Lynn_Sigler	1	Culture.Media.Media*:0.91;Culture.Biography.Biography*:0.69;Geography.Regions.Americas.North_America:0.57;Culture.Biography.Women:0.54	2026-11-07
 wikipedia:Jamie_Campbell_Bower	1	Culture.Media.Media*:0.95;Culture.Biography.Biography*:0.74;Culture.Media.Music:0.74	2026-11-07
 wikipedia:Jamie_Demetriou	1	Culture.Media.Media*:0.91;Culture.Media.Entertainment:0.79	2026-12-04
+wikipedia:Jamie_Dornan	1	Culture.Media.Media*:0.94;Culture.Media.Films:0.91	2026-12-15
 wikipedia:Jamie_Lee_Curtis	1	Culture.Media.Films:0.97;Culture.Media.Media*:0.97;Culture.Biography.Women:0.80;Culture.Biography.Biography*:0.77;Geography.Regions.Americas.North_America:0.50	2026-11-07
 wikipedia:Jamie_Miller_(singer)	1	Culture.Media.Media*:1.00;Culture.Media.Music:1.00	2026-11-07
+wikipedia:Jamie_O'Hara_(footballer)	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.91;Geography.Regions.Europe.Northern_Europe:0.52	2026-12-15
 wikipedia:Jamie_Raskin	1	Culture.Biography.Biography*:0.98;History_and_Society.Politics_and_government:0.97;Geography.Regions.Americas.North_America:0.97	2026-11-07
 wikipedia:Jamie_Vardy	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.78;Geography.Regions.Europe.Northern_Europe:0.74;Geography.Regions.Europe.Europe*:0.71	2026-11-07
 wikipedia:Jamil_Hopoate	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.96;Geography.Regions.Oceania:0.95	2026-11-07
@@ -4678,6 +4707,7 @@ wikipedia:Jean-Luc_Mélenchon	1	Geography.Regions.Europe.Western_Europe:0.90;Geo
 wikipedia:Jean-Luc_Picard	0	Culture.Media.Television:0.99;Culture.Media.Media*:0.98	2026-11-07
 wikipedia:Jean-Michel_Basquiat	1		2026-11-07
 wikipedia:Jean-Philippe_Mateta	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.92;Geography.Regions.Europe.Europe*:0.76;Geography.Regions.Europe.Western_Europe:0.55	2026-12-14
+wikipedia:Jean_Chrétien	1	Geography.Regions.Americas.North_America:0.91;Culture.Biography.Biography*:0.57	2026-12-15
 wikipedia:Jean_Drèze	1	Geography.Regions.Asia.Asia*:0.78;History_and_Society.Business_and_economics:0.75;Geography.Regions.Asia.South_Asia:0.52;Culture.Biography.Biography*:0.52	2026-11-07
 wikipedia:Jean_Grey	0	Culture.Literature:0.98;Culture.Visual_arts.Visual_arts*:0.98;Culture.Visual_arts.Comics_and_Anime:0.97	2026-11-07
 wikipedia:Jean_Grey_(Marvel_Cinematic_Universe)	0	Culture.Media.Media*:0.87;Culture.Literature:0.84;Culture.Visual_arts.Comics_and_Anime:0.70;Culture.Visual_arts.Visual_arts*:0.68;Culture.Media.Films:0.56	2026-11-07
@@ -4846,6 +4876,7 @@ wikipedia:Joana_Ribeiro	1	Culture.Biography.Biography*:0.98;Culture.Media.Media*
 wikipedia:Joanna_Page	1	Culture.Biography.Biography*:0.96;Geography.Regions.Europe.Northern_Europe:0.87;Culture.Media.Media*:0.87;Culture.Media.Television:0.82;Geography.Regions.Europe.Europe*:0.74	2026-11-17
 wikipedia:Joanne_McNally	1	Geography.Regions.Europe.Northern_Europe:0.99;Geography.Regions.Europe.Europe*:0.97;Culture.Media.Media*:0.86;Culture.Biography.Biography*:0.82;Culture.Media.Television:0.71;Culture.Media.Entertainment:0.55	2026-11-07
 wikipedia:Joanne_Whalley	1	Culture.Media.Media*:0.76;Culture.Biography.Biography*:0.74	2026-11-08
+wikipedia:Joanne_Young	1	Geography.Regions.Europe.Europe*:0.93;Culture.Biography.Biography*:0.87;History_and_Society.Politics_and_government:0.73;Geography.Regions.Europe.Northern_Europe:0.65	2026-12-15
 wikipedia:Joaquim_Boumtje-Boumtje	1	Culture.Sports:0.95;Culture.Biography.Biography*:0.54	2026-12-11
 wikipedia:Joaquin_Buckley	1	Culture.Biography.Biography*:0.98;Culture.Sports:0.97;Geography.Regions.Americas.North_America:0.83	2026-11-07
 wikipedia:Joaquin_Phoenix	1	Culture.Media.Media*:0.91;Culture.Media.Films:0.89;Culture.Biography.Biography*:0.55	2026-11-08
@@ -4890,6 +4921,7 @@ wikipedia:Joe_Root	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.55	2026-
 wikipedia:Joe_Salvati	1	Culture.Biography.Biography*:0.87;History_and_Society.Politics_and_government:0.56	2026-12-02
 wikipedia:Joel_Bennathan	1	Culture.Biography.Biography*:0.97;Geography.Regions.Europe.Europe*:0.78;Geography.Regions.Europe.Northern_Europe:0.75;History_and_Society.Politics_and_government:0.69	2026-11-10
 wikipedia:Joel_Edgerton	1	Geography.Regions.Oceania:0.97;Culture.Media.Media*:0.95;Culture.Media.Films:0.91	2026-11-07
+wikipedia:Joel_Huiqui	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.83	2026-12-15
 wikipedia:Joel_Oulette	1	Culture.Media.Media*:1.00;Culture.Media.Films:0.79;Culture.Media.Television:0.61	2026-11-07
 wikipedia:Joely_Collins	1	Culture.Media.Media*:0.87;Culture.Media.Films:0.53	2026-12-11
 wikipedia:Joely_Richardson	1	Culture.Biography.Biography*:0.95;Culture.Media.Media*:0.94;Culture.Media.Films:0.93;Culture.Biography.Women:0.75	2026-11-07
@@ -5444,6 +5476,7 @@ wikipedia:Killing_of_Lorenzo_Salgado_Araujo	0	Geography.Regions.Americas.North_A
 wikipedia:Killing_of_Rachel_Nickell	0	Geography.Regions.Europe.Northern_Europe:0.95;Geography.Regions.Europe.Europe*:0.90;History_and_Society.Politics_and_government:0.86;Culture.Biography.Biography*:0.78	2026-11-07
 wikipedia:Killing_of_Renee_Good	0	Geography.Regions.Americas.North_America:0.87;History_and_Society.Politics_and_government:0.67	2026-11-07
 wikipedia:Killing_of_Renée_Good	0	Geography.Regions.Americas.North_America:0.87;History_and_Society.Politics_and_government:0.67	2026-11-07
+wikipedia:Killing_of_Rob_and_Michele_Reiner	0	Geography.Regions.Americas.North_America:0.89;Culture.Media.Media*:0.82;Culture.Media.Films:0.55;Culture.Biography.Biography*:0.53	2026-12-15
 wikipedia:Killing_of_Sandra_Birchmore	0	Geography.Regions.Americas.North_America:0.74	2026-11-07
 wikipedia:Killing_of_Shani_Louk	0	Geography.Regions.Asia.West_Asia:0.84;Geography.Regions.Asia.Asia*:0.75	2026-11-07
 wikipedia:Killing_of_Suzanne_Jovin	0	Culture.Biography.Biography*:0.89;Geography.Regions.Americas.North_America:0.61	2026-11-28
@@ -5568,6 +5601,7 @@ wikipedia:Kym_Herjavec	1	Culture.Biography.Biography*:0.84;Geography.Regions.Oce
 wikipedia:Kym_Karath	1	Culture.Biography.Biography*:1.00;Culture.Biography.Women:0.94;Culture.Media.Media*:0.59;Culture.Media.Films:0.50	2026-12-02
 wikipedia:Kyren_Lacy	1	Culture.Sports:1.00;Culture.Biography.Biography*:1.00	2026-11-08
 wikipedia:Kyrsten_Sinema	1	History_and_Society.Politics_and_government:0.97;Geography.Regions.Americas.North_America:0.91;Culture.Biography.Biography*:0.88	2026-11-07
+wikipedia:Kôrêdugaw	0		2026-12-15
 wikipedia:L	0	Culture.Linguistics:0.98	2026-11-07
 wikipedia:L'	0	Culture.Linguistics:0.93	2026-11-07
 wikipedia:L._K._Advani	1	Geography.Regions.Asia.Asia*:0.59;Culture.Biography.Biography*:0.53	2026-11-07
@@ -6494,6 +6528,7 @@ wikipedia:Mel_Brooks	1	Culture.Media.Media*:0.93;Culture.Biography.Biography*:0.
 wikipedia:Mel_Gibson	1	Culture.Media.Media*:0.95;Culture.Media.Films:0.92;Culture.Biography.Biography*:0.56	2026-11-08
 wikipedia:Mel_Giedroyc	1	Culture.Media.Media*:0.96;Culture.Media.Television:0.95;Culture.Biography.Biography*:0.87	2026-11-14
 wikipedia:Mel_Jarnson	1	Culture.Media.Media*:0.86;Culture.Media.Films:0.82	2026-11-07
+wikipedia:Mel_Tiangco	1	Geography.Regions.Asia.Southeast_Asia:0.97;Culture.Biography.Biography*:0.96;Geography.Regions.Asia.Asia*:0.96;Culture.Media.Media*:0.86	2026-12-15
 wikipedia:Melania_(film)	0	Culture.Media.Media*:0.99;Culture.Media.Films:0.93;Geography.Regions.Americas.North_America:0.59	2026-11-07
 wikipedia:Melania_Trump	1	Culture.Biography.Biography*:0.93;Culture.Biography.Women:0.84;Geography.Regions.Americas.North_America:0.80	2026-11-07
 wikipedia:Melanie_Griffith	1	Culture.Media.Films:0.98;Culture.Media.Media*:0.97;Culture.Biography.Women:0.86;Culture.Biography.Biography*:0.71	2026-11-07
@@ -6776,6 +6811,7 @@ wikipedia:Money_in_the_Bank_(2025)	0	Culture.Media.Entertainment:1.00;Culture.Me
 wikipedia:Money_in_the_Bank_(2026)	0	Culture.Media.Entertainment:1.00;Culture.Media.Television:1.00;Culture.Media.Media*:1.00	2026-11-07
 wikipedia:Monica_Barbaro	1	Culture.Media.Media*:0.99;Culture.Biography.Biography*:0.86;Culture.Media.Films:0.75;Geography.Regions.Americas.North_America:0.50	2026-11-07
 wikipedia:Monica_Bellucci	1	Culture.Media.Media*:0.92;Culture.Media.Films:0.88;Geography.Regions.Europe.Europe*:0.58;Culture.Biography.Biography*:0.53	2026-12-12
+wikipedia:Monica_Crowley	1	Culture.Biography.Biography*:0.89;Geography.Regions.Americas.North_America:0.65	2026-12-15
 wikipedia:Monica_Lewinsky	1	Culture.Biography.Biography*:0.94;Geography.Regions.Americas.North_America:0.77	2026-11-08
 wikipedia:Monica_Witt	1	Geography.Regions.Americas.North_America:0.55;Culture.Biography.Biography*:0.52;History_and_Society.Military_and_warfare:0.50	2026-11-07
 wikipedia:Monkey_Punch	1	Culture.Visual_arts.Comics_and_Anime:0.99;Culture.Visual_arts.Visual_arts*:0.99;Culture.Literature:0.98;Culture.Biography.Biography*:0.74	2026-12-12
@@ -7126,6 +7162,7 @@ wikipedia:Nine-dash_line	0	Geography.Regions.Asia.East_Asia:0.98;Geography.Regio
 wikipedia:Nipah_virus	0	STEM.STEM*:0.99;STEM.Biology:0.99	2026-11-07
 wikipedia:Nirmal_Purja	1	Geography.Regions.Asia.Asia*:0.84;Geography.Regions.Asia.South_Asia:0.84;Culture.Biography.Biography*:0.76	2026-11-07
 wikipedia:Nirvana_(band)	1	Culture.Media.Music:0.99;Culture.Media.Media*:0.99;Culture.Biography.Biography*:0.60	2026-11-07
+wikipedia:Nissan_Skyline	0	History_and_Society.Transportation:0.81;STEM.Engineering:0.79;STEM.STEM*:0.79	2026-12-15
 wikipedia:Nitesh_Tiwari	1	Geography.Regions.Asia.South_Asia:0.97;Geography.Regions.Asia.Asia*:0.96;Culture.Media.Media*:0.96;Culture.Media.Films:0.93;Culture.Biography.Biography*:0.76	2026-11-07
 wikipedia:Nithya_Raman	1	Culture.Biography.Biography*:0.93;Geography.Regions.Americas.North_America:0.79	2026-11-07
 wikipedia:Nitin_Nabin	1	Culture.Biography.Biography*:0.96;Geography.Regions.Asia.South_Asia:0.93;Geography.Regions.Asia.Asia*:0.92	2026-11-07
@@ -7500,6 +7537,7 @@ wikipedia:Paul_McGuinness	1	Geography.Regions.Europe.Europe*:0.95;Geography.Regi
 wikipedia:Paul_Mescal	1	Culture.Media.Media*:0.89;Culture.Media.Films:0.79;Geography.Regions.Europe.Northern_Europe:0.71;Geography.Regions.Europe.Europe*:0.62	2026-11-07
 wikipedia:Paul_Mitchell_(footballer,_born_1981)	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.98;Geography.Regions.Europe.Europe*:0.50	2026-12-02
 wikipedia:Paul_Reubens	1	Culture.Media.Media*:0.96;Culture.Biography.Biography*:0.65;Culture.Media.Films:0.59;Geography.Regions.Americas.North_America:0.53	2026-11-08
+wikipedia:Paul_Rudd	1	Culture.Media.Media*:0.96;Geography.Regions.Americas.North_America:0.90;Culture.Media.Films:0.86;Culture.Biography.Biography*:0.66	2026-12-15
 wikipedia:Paul_Simon	1	Culture.Media.Music:0.96;Culture.Media.Media*:0.96;Culture.Biography.Biography*:0.52	2026-11-28
 wikipedia:Paul_St-Pierre_Plamondon	1	Geography.Regions.Americas.North_America:0.99;Culture.Biography.Biography*:0.78	2026-11-07
 wikipedia:Paul_Thomas_Anderson	1	Culture.Media.Media*:0.97;Culture.Media.Films:0.96;Culture.Biography.Biography*:0.62	2026-11-07
@@ -8238,6 +8276,7 @@ wikipedia:Rudolph_the_Red-Nosed_Reindeer_(TV_special)	0	Culture.Media.Media*:0.6
 wikipedia:Rudy_Giuliani	1	Geography.Regions.Americas.North_America:0.80;Culture.Biography.Biography*:0.59;History_and_Society.Politics_and_government:0.56	2026-11-07
 wikipedia:Rufus_Sewell	1	Culture.Media.Media*:0.79;Culture.Media.Films:0.69;Culture.Performing_arts:0.59	2026-11-07
 wikipedia:Rugby_League_World_Cup	0	Culture.Sports:0.98	2026-11-07
+wikipedia:Rugrats:_Search_for_Reptar	0	Culture.Media.Media*:1.00;Culture.Media.Video_games:1.00;Culture.Internet_culture:1.00	2026-12-15
 wikipedia:Ruhollah_Khomeini	0		2026-11-07
 wikipedia:Rukidi_IV_of_Tooro	0	Geography.Regions.Africa.Eastern_Africa:1.00;Geography.Regions.Africa.Africa*:1.00;Culture.Biography.Biography*:0.94	2026-11-07
 wikipedia:Rukmini_Vasanth	1	Culture.Media.Films:0.89;Geography.Regions.Asia.South_Asia:0.84;Geography.Regions.Asia.Asia*:0.82;Culture.Biography.Biography*:0.76;Culture.Media.Media*:0.75	2026-11-07
@@ -8258,6 +8297,7 @@ wikipedia:Russian_corvette_Merkury	0	History_and_Society.Transportation:0.96;His
 wikipedia:Russian_invasion_of_Ukraine	0	Geography.Regions.Europe.Europe*:0.81;Geography.Regions.Europe.Eastern_Europe:0.77;History_and_Society.Military_and_warfare:0.56	2026-11-07
 wikipedia:Russian_war_crimes	0	History_and_Society.Military_and_warfare:0.89;Geography.Regions.Europe.Europe*:0.75;Geography.Regions.Europe.Eastern_Europe:0.71	2026-11-07
 wikipedia:Russo-Ukrainian_War	0	Geography.Regions.Europe.Eastern_Europe:0.90;Geography.Regions.Europe.Europe*:0.89	2026-11-08
+wikipedia:Rusty-Jake_Rodriguez	1	Culture.Biography.Biography*:0.93;Culture.Sports:0.84	2026-12-15
 wikipedia:Ruth_Bradley	1	Geography.Regions.Europe.Northern_Europe:0.98;Geography.Regions.Europe.Europe*:0.94;Culture.Biography.Biography*:0.77;Culture.Media.Media*:0.71	2026-11-07
 wikipedia:Ruth_Codd	1	Culture.Media.Media*:0.98	2026-11-07
 wikipedia:Ruth_Ellis	1	Geography.Regions.Europe.Northern_Europe:0.84;Culture.Biography.Biography*:0.71;Geography.Regions.Europe.Europe*:0.67	2026-11-08
@@ -8364,6 +8404,7 @@ wikipedia:Sam_Elliott	1	Culture.Media.Media*:0.92;Culture.Media.Films:0.84;Geogr
 wikipedia:Sam_Esmail	1	Culture.Media.Media*:0.92	2026-12-05
 wikipedia:Sam_Forstag	1	History_and_Society.Politics_and_government:0.97;Geography.Regions.Americas.North_America:0.96;Culture.Biography.Biography*:0.87	2026-11-07
 wikipedia:Sam_Hartman	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.98	2026-11-14
+wikipedia:Sam_Heughan	1	Culture.Media.Media*:0.81;Culture.Biography.Biography*:0.66;Culture.Media.Films:0.53	2026-12-15
 wikipedia:Sam_Houser	1	Culture.Media.Video_games:0.98;Culture.Internet_culture:0.98;Culture.Media.Media*:0.94;Culture.Biography.Biography*:0.84	2026-11-19
 wikipedia:Sam_Leavitt_(American_football)	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.95	2026-11-07
 wikipedia:Sam_Levinson	1	Culture.Media.Media*:0.97;Culture.Media.Films:0.74	2026-11-07
@@ -8616,6 +8657,7 @@ wikipedia:Shedeur_Sanders	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.9
 wikipedia:Shefali_Jariwala	1	Geography.Regions.Asia.South_Asia:0.97;Geography.Regions.Asia.Asia*:0.93;Culture.Biography.Biography*:0.69;Culture.Media.Media*:0.63	2026-11-08
 wikipedia:Sheikh_Hasina	1	Geography.Regions.Asia.South_Asia:0.97;Geography.Regions.Asia.Asia*:0.97	2026-11-07
 wikipedia:Sheila_Ford_Hamp	1	Culture.Sports:1.00;Geography.Regions.Americas.North_America:0.88	2026-11-26
+wikipedia:Sheila_Martin	1	History_and_Society.History:0.95;Culture.Biography.Women:0.94;Geography.Regions.Americas.North_America:0.92;Culture.Biography.Biography*:0.85	2026-12-15
 wikipedia:Shelby_Rabara	1	Culture.Biography.Biography*:1.00;Culture.Media.Media*:0.74;Culture.Biography.Women:0.55	2026-11-07
 wikipedia:Shelley_Beattie	1	Geography.Regions.Americas.North_America:0.87;Culture.Biography.Biography*:0.64	2026-11-07
 wikipedia:Shelley_Duvall	1	Culture.Media.Media*:0.97;Culture.Media.Films:0.96;Culture.Biography.Women:0.68;Culture.Biography.Biography*:0.58	2026-11-09
@@ -8670,6 +8712,7 @@ wikipedia:Siena_Agudong	1	Culture.Media.Media*:0.99;Culture.Media.Films:0.91;Cul
 wikipedia:Sienna_Miller	1	Culture.Media.Media*:0.86;Culture.Biography.Biography*:0.73;Culture.Media.Films:0.70	2026-11-07
 wikipedia:Sienna_Spiro	1	Culture.Media.Music:1.00;Culture.Media.Media*:1.00;Culture.Biography.Biography*:0.77;Culture.Biography.Women:0.58	2026-11-07
 wikipedia:Sigma_(film)	0	Culture.Media.Media*:0.99;Culture.Media.Films:0.98;Geography.Regions.Asia.South_Asia:0.88;Geography.Regions.Asia.Asia*:0.86	2026-11-07
+wikipedia:Signs_of_AI_writing	0		2026-12-15
 wikipedia:Sigourney_Weaver	1	Culture.Media.Films:0.97;Culture.Media.Media*:0.96;Culture.Biography.Women:0.69;Culture.Biography.Biography*:0.63	2026-11-07
 wikipedia:Sikandar_(2025_film)	0	Culture.Media.Media*:0.98;Culture.Media.Films:0.96;Geography.Regions.Asia.South_Asia:0.85;Geography.Regions.Asia.Asia*:0.83	2026-11-08
 wikipedia:Silent_Hill:_Townfall	0	Culture.Media.Media*:1.00;Culture.Internet_culture:1.00;Culture.Media.Video_games:1.00	2026-11-07
@@ -8921,6 +8964,7 @@ wikipedia:Steve_Kazee	1	Culture.Biography.Biography*:0.98;Culture.Performing_art
 wikipedia:Steve_Kornacki	1	Culture.Biography.Biography*:0.99;Geography.Regions.Americas.North_America:0.77;History_and_Society.Society:0.68	2026-11-07
 wikipedia:Steve_Martin	1	Culture.Media.Media*:0.94;Culture.Biography.Biography*:0.73;Culture.Media.Films:0.59;Geography.Regions.Americas.North_America:0.53	2026-11-27
 wikipedia:Steve_McQueen	1	Culture.Biography.Biography*:0.57;Culture.Media.Media*:0.55;Geography.Regions.Americas.North_America:0.52	2026-11-07
+wikipedia:Steve_Perry	1	Culture.Media.Music:0.99;Culture.Media.Media*:0.99	2026-12-15
 wikipedia:Steve_Sarkisian	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.90;Geography.Regions.Americas.North_America:0.57	2026-11-07
 wikipedia:Steve_Stevens	1	Culture.Media.Music:0.99;Culture.Media.Media*:0.99	2026-12-11
 wikipedia:Steve_Witkoff	1	Culture.Biography.Biography*:0.93	2026-11-07
@@ -9349,6 +9393,7 @@ wikipedia:The_Hunger_Games:_Sunrise_on_the_Reaping	0	Culture.Media.Media*:0.97;C
 wikipedia:The_Hunger_Games:_The_Ballad_of_Songbirds_&_Snakes	0	Culture.Media.Media*:0.99;Culture.Media.Films:0.91	2026-11-09
 wikipedia:The_Hunger_Games_(film)	0	Culture.Media.Media*:0.98;Culture.Media.Films:0.94	2026-11-15
 wikipedia:The_Hunger_Games_(franchise)	0	Culture.Media.Media*:0.97;Culture.Media.Films:0.79	2026-11-15
+wikipedia:The_Hunt_for_Gollum	0	Culture.Media.Media*:0.82	2026-12-15
 wikipedia:The_Hunting_Wives	0	Culture.Media.Media*:0.98;Culture.Media.Television:0.66;Geography.Regions.Americas.North_America:0.57	2026-11-07
 wikipedia:The_Idea_of_You	0	Culture.Media.Media*:1.00;Culture.Media.Films:0.97	2026-11-09
 wikipedia:The_Inner_Light_(Star_Trek:_The_Next_Generation)	0	Culture.Media.Media*:0.99;Culture.Media.Television:0.88;Culture.Media.Entertainment:0.79	2026-11-07
@@ -9384,6 +9429,7 @@ wikipedia:The_Lord_of_the_Rings:_The_Rings_of_Power	0	Culture.Media.Media*:0.90	
 wikipedia:The_Lord_of_the_Rings:_The_Rings_of_Power_season_2	0	Culture.Media.Media*:0.96	2026-11-09
 wikipedia:The_Lord_of_the_Rings:_The_Rings_of_Power_season_3	0	Culture.Media.Media*:0.99;Culture.Media.Films:0.52	2026-11-12
 wikipedia:The_Lord_of_the_Rings:_The_War_of_the_Rohirrim	0	Culture.Media.Media*:0.95;Culture.Media.Films:0.85	2026-11-09
+wikipedia:The_Lord_of_the_Rings_(film_series)	0	Culture.Media.Media*:0.96;Culture.Media.Films:0.85	2026-12-15
 wikipedia:The_Lost_Bus	0	Culture.Media.Media*:0.98;Culture.Media.Films:0.77;Geography.Regions.Americas.North_America:0.54	2026-11-08
 wikipedia:The_Love_Hypothesis	0	Culture.Media.Media*:0.97;Culture.Media.Films:0.89;Culture.Literature:0.66	2026-11-07
 wikipedia:The_Love_Hypothesis_(film)	0	Culture.Media.Media*:1.00;Culture.Media.Films:0.99	2026-11-07
@@ -9588,6 +9634,7 @@ wikipedia:Thunderbolts*	0	Culture.Visual_arts.Comics_and_Anime:0.96;Culture.Lite
 wikipedia:Tia_Carrere	1	Culture.Media.Media*:0.94;Culture.Biography.Biography*:0.91;Culture.Media.Films:0.84;Geography.Regions.Americas.North_America:0.56	2026-11-07
 wikipedia:Tiangong_space_station	0	STEM.STEM*:0.97;STEM.Space:0.97;History_and_Society.Transportation:0.91;STEM.Technology:0.91;Geography.Regions.Asia.Asia*:0.55;Geography.Regions.Asia.East_Asia:0.54	2026-11-26
 wikipedia:Tibet	0	Geography.Regions.Asia.Asia*:0.96;Geography.Regions.Asia.East_Asia:0.90	2026-11-07
+wikipedia:Tiffani_Thiessen	1	Culture.Biography.Biography*:0.90;Culture.Media.Media*:0.80;Culture.Biography.Women:0.62	2026-12-15
 wikipedia:Tiffany_Hayes	1	Culture.Biography.Biography*:1.00;Culture.Biography.Women:1.00;Culture.Sports:1.00	2026-11-07
 wikipedia:Tiffany_Pollard	1	Culture.Media.Media*:0.84;Culture.Biography.Biography*:0.70	2026-11-07
 wikipedia:Tiffany_Stratton	1	Culture.Media.Entertainment:1.00;Culture.Media.Television:0.99;Culture.Media.Media*:0.99;Culture.Biography.Biography*:0.79	2026-11-09
@@ -9654,6 +9701,7 @@ wikipedia:Todd_Stashwick	1	Culture.Biography.Biography*:0.99;Culture.Media.Films
 wikipedia:Together_(2025_film)	0	Culture.Media.Films:1.00;Culture.Media.Media*:1.00	2026-11-07
 wikipedia:Together_(Israel)	0	Geography.Regions.Asia.West_Asia:0.95;Geography.Regions.Asia.Asia*:0.94;History_and_Society.Politics_and_government:0.78	2026-11-07
 wikipedia:Together_for_Catalonia_(2020)	0	History_and_Society.Politics_and_government:0.89;Geography.Regions.Europe.Southern_Europe:0.86;Geography.Regions.Europe.Europe*:0.83	2026-11-30
+wikipedia:Toledo_War	0	Geography.Regions.Americas.North_America:0.97	2026-12-15
 wikipedia:Tom_Aspinall	1	Culture.Sports:0.99;Culture.Biography.Biography*:0.96;Geography.Regions.Europe.Europe*:0.56	2026-11-08
 wikipedia:Tom_Bateman_(actor)	1	Culture.Media.Films:0.98;Culture.Biography.Biography*:0.97;Culture.Media.Media*:0.93;Geography.Regions.Europe.Northern_Europe:0.83;Geography.Regions.Europe.Europe*:0.74	2026-11-07
 wikipedia:Tom_Blyth	1	Culture.Biography.Biography*:0.96;Culture.Media.Media*:0.91;Culture.Media.Films:0.81	2026-11-07
@@ -9780,6 +9828,7 @@ wikipedia:Troy_Jackson	1	Geography.Regions.Americas.North_America:0.74;Culture.B
 wikipedia:Troy_Jackson_(politician)	1	Geography.Regions.Americas.North_America:0.74;Culture.Biography.Biography*:0.59	2026-11-07
 wikipedia:Troy_Parrott	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.87;Geography.Regions.Europe.Europe*:0.82;Geography.Regions.Europe.Northern_Europe:0.63	2026-11-07
 wikipedia:True_Detective_(season_4)	0	Culture.Media.Media*:0.94;Culture.Media.Television:0.77	2026-11-09
+wikipedia:Trump_National_Doral_Miami	0	Geography.Regions.Americas.North_America:0.67	2026-12-15
 wikipedia:Tu_Meri_Main_Tera_Main_Tera_Tu_Meri	0	Culture.Media.Media*:0.99;Culture.Media.Films:0.97;Geography.Regions.Asia.South_Asia:0.69;Geography.Regions.Asia.Asia*:0.68	2026-11-07
 wikipedia:Tua_Tagovailoa	1	Culture.Sports:0.98;Culture.Biography.Biography*:0.93;Geography.Regions.Americas.North_America:0.55	2026-11-29
 wikipedia:Tuatara	0	STEM.STEM*:1.00;STEM.Biology:0.98	2026-11-10
@@ -10153,6 +10202,7 @@ wikipedia:Way_of_the_Warrior_Kid	0	Culture.Media.Media*:0.99;Culture.Media.Films
 wikipedia:Wayne_Gretzky	1	Culture.Sports:1.00;Geography.Regions.Americas.North_America:0.88;Culture.Biography.Biography*:0.80	2026-11-08
 wikipedia:Wayne_Rooney	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.66;Geography.Regions.Europe.Europe*:0.64	2026-11-07
 wikipedia:Wayward_(miniseries)	0	Culture.Media.Media*:0.88;Culture.Media.Television:0.88	2026-11-07
+wikipedia:We_Are_the_World	0	Culture.Media.Media*:0.89;Culture.Media.Music:0.85	2026-12-15
 wikipedia:We_Be_Clubbin'_(South_Park)	0	Culture.Media.Media*:1.00;Culture.Media.Entertainment:1.00;Culture.Media.Television:1.00;Geography.Regions.Americas.North_America:0.99	2026-11-13
 wikipedia:We_Live_in_Time	0	Culture.Media.Media*:0.99;Culture.Media.Films:0.99	2026-11-08
 wikipedia:We_Were_Liars	0	Culture.Literature:1.00;Culture.Media.Books:0.91;Culture.Media.Media*:0.82	2026-11-08
@@ -10248,6 +10298,7 @@ wikipedia:William_Shatner	1	Culture.Media.Media*:0.95;Geography.Regions.Americas
 wikipedia:William_the_Conqueror	0	Culture.Biography.Biography*:0.91;History_and_Society.History:0.89;Geography.Regions.Europe.Europe*:0.77	2026-11-07
 wikipedia:Willie_Carr	1	Culture.Biography.Biography*:0.97;Culture.Sports:0.96	2026-11-30
 wikipedia:Willie_Crain_Jr.	1	Culture.Biography.Biography*:0.92;Geography.Regions.Americas.North_America:0.82	2026-12-12
+wikipedia:Willie_Johnston	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.87	2026-12-15
 wikipedia:Willie_Nelson	1	Culture.Media.Music:0.91;Culture.Media.Media*:0.91	2026-11-07
 wikipedia:Willow_Shields	1	Culture.Media.Media*:0.98;Culture.Media.Films:0.90;Culture.Biography.Biography*:0.59	2026-11-18
 wikipedia:Willson_Contreras	1	Culture.Sports:1.00;Culture.Biography.Biography*:0.97;Geography.Regions.Americas.South_America:0.61	2026-11-07
