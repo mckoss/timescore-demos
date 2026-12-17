@@ -1,5 +1,6 @@
 key	tmdb_id	title	year	poster_path	checked
 imdb:tt0099785	771	Home Alone	1990	/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg	2026-12-02
+imdb:tt0314331	508	Love Actually	2003	/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg	2026-12-17
 imdb:tt0319343	10719	Elf	2003	/oOleziEempUPu96jkGs0Pj6tKxj.jpg	2026-12-14
 imdb:tt0372784	272	Batman Begins	2005	/sPX89Td70IDDjVr85jdSBb4rWGr.jpg	2026-11-07
 imdb:tt0381061	36557	Casino Royale	2006	/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg	2026-11-24
@@ -18,6 +19,7 @@ imdb:tt1392170	70160	The Hunger Games	2012	/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg	2026
 imdb:tt14173636	950028	The Invite	2026	/b7Dr8Chzse8VagexAporUu2RtLx.jpg	2026-11-06
 imdb:tt14413964	1595124	Steps	2026	/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg	2026-11-25
 imdb:tt14513804	822119	Captain America: Brave New World	2025	/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg	2026-12-16
+imdb:tt14902008	1023568	Oh My Ghost	2022	/6dZODFnxcUdzlKDCerHanAJ5sBG.jpg	2026-12-17
 imdb:tt15239678	693134	Dune: Part Two	2024	/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg	2026-11-20
 imdb:tt15310694	582473	Mayan	2024	/2Bph1WfxncY1pdcWYXzfcwctI9r.jpg	2026-12-05
 imdb:tt15398776	872585	Oppenheimer	2023	/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg	2026-11-07
@@ -156,6 +158,7 @@ tmdb:1283515	1283515	Verity	2026	/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg	2026-11-04
 tmdb:1284041	1284041	The Last House	2026	/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg	2026-11-04
 tmdb:1284465	1284465	The Death of Robin Hood	2026	/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg	2026-11-04
 tmdb:1285366	1285366	Shape of My Heart	2024	/3r0O6BW9USoZ9mteCVyNKMQriRL.jpg	2026-11-04
+tmdb:1286656	1286656	I Play Rocky	2026	/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg	2026-12-17
 tmdb:1288445	1288445	Mutiny	2026	/pu2VxGlpGwffOx292w18b1tv96j.jpg	2026-11-04
 tmdb:1290418	1290418	The Cycle	2026	/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg	2026-11-07
 tmdb:1291595	1291595	Insidious: Out of the Further	2026	/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg	2026-11-04
