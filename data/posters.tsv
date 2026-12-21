@@ -1,5 +1,6 @@
 key	tmdb_id	title	year	poster_path	checked
 imdb:tt0099785	771	Home Alone	1990	/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg	2026-12-02
+imdb:tt0104431	772	Home Alone 2: Lost in New York	1992	/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg	2026-12-21
 imdb:tt0314331	508	Love Actually	2003	/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg	2026-12-17
 imdb:tt0319343	10719	Elf	2003	/oOleziEempUPu96jkGs0Pj6tKxj.jpg	2026-12-14
 imdb:tt0372784	272	Batman Begins	2005	/sPX89Td70IDDjVr85jdSBb4rWGr.jpg	2026-11-07
@@ -112,6 +113,7 @@ imdb:tt41463014	1648189	Arivu	2026	/uTwLkB4tzKOn9PqBwxEdbYAK4MH.jpg	2026-12-14
 imdb:tt41475665	1745964	Spring in Imroz	2026	/ygwK4aTUHzTOHnvPMuFJYJei026.jpg	2026-11-25
 imdb:tt4154756	299536	Avengers: Infinity War	2018	/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg	2026-12-18
 imdb:tt4154796	299534	Avengers: Endgame	2019	/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg	2026-11-20
+imdb:tt42480032	1675315	Love Bite	2026	/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg	2026-12-21
 imdb:tt42854785	1698932	Kaali Kheti	2026	/bM2zEwL2i9521EFZ94GXli1N8Dj.jpg	2026-11-25
 imdb:tt43636043	1783280	Party Animals	2026	/lDMqG2VsF0dqDRCJSgMk662QSfq.jpg	2026-12-04
 imdb:tt43655467	1727734	Ali G: Who Iz I?	2026	/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg	2026-11-06
@@ -183,6 +185,7 @@ tmdb:1376400	1376400	Crawlers	2026	/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg	2026-11-07
 tmdb:1377237	1377237	Runner	2026	/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg	2026-11-04
 tmdb:1379537	1379537	The Gallerist	2026	/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg	2026-12-07
 tmdb:1381071	1381071	Godzilla Minus Zero	2026	/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg	2026-11-07
+tmdb:1381273	1381273	Paper Tiger	2026	/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg	2026-12-21
 tmdb:1384216	1384216	The Dog Stars	2026	/5O616X9vmRzQdB68PHzBewPittd.jpg	2026-11-04
 tmdb:1386315	1386315	The Runner	2026	/uxCaBoYXsDC4A0SqTm3SISj0OwK.jpg	2026-11-04
 tmdb:1389765	1389765	Batman: Knightfall Part 2: Knightquest	2026	/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg	2026-12-20
@@ -201,6 +204,7 @@ tmdb:1440098	1440098	Drawn Together	2026	/6rpvddXbaQPOi0fB2HKWbZ3uUSg.jpg	2026-1
 tmdb:1453407	1453407	Gajab Raat	2026	/e4N7M52cBbyi24xLga8yI6yt1u1.jpg	2026-11-07
 tmdb:1458300	1458300	The Mosquito Bowl	2026	/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg	2026-11-29
 tmdb:1474226	1474226	Evil Dress	2026	/4346oRUfjNtBezOQoKiu31J34L9.jpg	2026-11-14
+tmdb:1480276	1480276	Inherit	2026	/mcHtO8g68IESEsoAwg4kJzztMlV.jpg	2026-12-21
 tmdb:1480665	1480665	The Hunchback, Soul of Paris	2026	/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg	2026-12-02
 tmdb:1481343	1481343	The Devil's Mouth	2026	/lH8k9uCWYn2b2gsYleqYBDPbWa8.jpg	2026-11-04
 tmdb:1481600	1481600	Operation Kabul	2025	/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg	2026-12-07
