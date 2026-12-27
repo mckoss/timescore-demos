@@ -1,10 +1,14 @@
 key	tmdb_id	title	year	poster_path	checked
+imdb:tt0038650	1585	It's a Wonderful Life	1946	/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg	2026-12-27
 imdb:tt0095016	562	Die Hard	1988	/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg	2026-12-26
 imdb:tt0097958	5825	National Lampoon's Christmas Vacation	1989	/oat42hUw8XzKYUmfy0YLAxYd484.jpg	2026-12-26
 imdb:tt0099785	771	Home Alone	1990	/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg	2026-12-02
 imdb:tt0104431	772	Home Alone 2: Lost in New York	1992	/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg	2026-12-21
+imdb:tt0104940	10437	The Muppet Christmas Carol	1992	/ssrV29QSVVJuemBHho0Qx7pFYak.jpg	2026-12-27
+imdb:tt0170016	8871	How the Grinch Stole Christmas	2000	/1WZbbPApEivA421gCOluuzMMKCk.jpg	2026-12-27
 imdb:tt0314331	508	Love Actually	2003	/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg	2026-12-17
 imdb:tt0319343	10719	Elf	2003	/oOleziEempUPu96jkGs0Pj6tKxj.jpg	2026-12-14
+imdb:tt0338348	5255	The Polar Express	2004	/eOoCzH0MqeGr2taUZO4SwG416PF.jpg	2026-12-27
 imdb:tt0372784	272	Batman Begins	2005	/sPX89Td70IDDjVr85jdSBb4rWGr.jpg	2026-11-07
 imdb:tt0381061	36557	Casino Royale	2006	/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg	2026-11-24
 imdb:tt0434409	752	V for Vendetta	2006	/1avD1JeaRiJX5M4ahPdZPypGoGN.jpg	2026-11-07
@@ -50,6 +54,7 @@ imdb:tt24818230	1131943	Madden	2026	/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg	2026-11-21
 imdb:tt26242352	1755818	Blind Game	2026	/kO9q6StIAUBpfcKVtTSth7zOE2C.jpg	2026-11-22
 imdb:tt26581740	1078605	Weapons	2025	/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg	2026-11-06
 imdb:tt26657236	1083381	Backrooms	2026	/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg	2026-11-06
+imdb:tt26735127	1260649	Jumanji: Open World	2026	/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg	2026-12-27
 imdb:tt27050858	1269325	Drishyam: The Conclusion	2026	/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg	2026-12-01
 imdb:tt27124947	1209723	Yeh Prem Mol Liya	2026	/f2XKJttm518cZMeUmOlC3cCZf0E.jpg	2026-11-30
 imdb:tt27165187	1101383	The End of Oak Street	2026	/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg	2026-11-10
@@ -277,9 +282,11 @@ tmdb:438631	438631	Dune	2021	/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg	2026-12-11
 tmdb:454639	454639	Masters of the Universe	2026	/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg	2026-11-04
 tmdb:460458	460458	Resident Evil: Welcome to Raccoon City	2021	/7uRbWOXxpWDMtnsd2PF3clu65jc.jpg	2026-11-04
 tmdb:494656	494656	The Legend of the Black Charro	2018	/fDLJ5vIeRL68cIHlob11w2pBzH0.jpg	2026-11-11
+tmdb:508	508	Love Actually	2003	/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg	2026-12-27
 tmdb:509467	509467	The Vanished	2018	/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg	2026-11-26
 tmdb:634649	634649	Spider-Man: No Way Home	2021	/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg	2026-11-04
 tmdb:656908	656908	Ramayana: Rise of a Legend	2026	/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg	2026-11-08
+tmdb:671	671	Harry Potter and the Philosopher's Stone	2001	/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg	2026-12-27
 tmdb:687163	687163	Project Hail Mary	2026	/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg	2026-11-04
 tmdb:693134	693134	Dune: Part Two	2024	/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg	2026-12-06
 tmdb:695721	695721	The Hunger Games: The Ballad of Songbirds & Snakes	2023	/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg	2026-11-24
